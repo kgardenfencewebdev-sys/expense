@@ -1,0 +1,352 @@
+[
+{
+"vendor": "บริษัท ยูเนี่ยนกัลวาไนเซอร์ จำกัด",
+"items": "ค่าชุบบริการฮอตดิบกัลวาไนซ์",
+"category": "cogs"
+},
+{
+"vendor": "บริษัท แสงเจริญ ฮอทดิพ กัลวาไนซ์ จำกัด",
+"items": "ค่าชุบบริการกัลวาไนซ์",
+"category": "cogs"
+},
+{
+"vendor": "ห้างหุ้นส่วนจำกัด ทรัพย์ทองเอก",
+"items": "พ่นสี",
+"category": "cogs"
+},
+{
+"vendor": "บริษัท ลี้หย่งฮั้ว สตีล จำกัด",
+"items": "ลวด",
+"category": "cogs"
+},
+{
+"vendor": "ห้างหุ้นส่วนจำกัด รุ่งทวีโลหะกิจราชพฤกษ์",
+"items": "แป๊บ/ท่อ/เพลา/แผ่นดำ",
+"category": "cogs"
+},
+{
+"vendor": "เจ๊อ๋าค้าเหล็ก",
+"items": "เหล็กแผ่น",
+"category": "cogs"
+},
+{
+"vendor": "บริษัท โกลแอดวานซ์ทรานสปอร์ต จำกัด",
+"items": "หิน/ทราย",
+"category": "cogs"
+},
+{
+"vendor": "ห้างหุ้นส่วนจำกัด เจริญเพ้นท์",
+"items": "สี/ปี๊บ",
+"category": "cogs"
+},
+{
+"vendor": "บริษัท พีอาร์ แมชชีนทูลส์ จำกัด",
+"items": "เครื่องมือช่าง",
+"category": "machinery"
+},
+{
+"vendor": "ห้างหุ้นส่วนจำกัด เค.ซี.เอ็ม เอ็นจิเนียริ่ง",
+"items": "เครื่องจักรต่างๆ",
+"category": "machinery"
+},
+{
+"vendor": "บริษัท ออล พาร์ท อินเตอร์เทรด จำกัด",
+"items": "ใบเลื่อย",
+"category": "supplies"
+},
+{
+"vendor": "บริษัท ไทยคูณสตีล จำกัด",
+"items": "ท่อกลม/ลวด",
+"category": "cogs"
+},
+{
+"vendor": "บริษัท ไทยคูณเชน จำกัด",
+"items": "เหล็กลวด",
+"category": "cogs"
+},
+{
+"vendor": "บริษัท เจริญซีเมนต์ จำกัด",
+"items": "ปูนอินทรีย์ดำ-ผง",
+"category": "cogs"
+},
+{
+"vendor": "บริษัท เอส.เจ สกรูไทย จำกัด",
+"items": "BOLT/น็อต",
+"category": "cogs"
+},
+{
+"vendor": "บริษัท ซัน ซัน ซัพพลาย จำกัด",
+"items": "สกรู/หัวน็อต",
+"category": "cogs"
+},
+{
+"vendor": "บริษัท นวพงษ์ ดิสทริบิวชั่น จำกัด",
+"items": "อะไหล่เครื่องจักร",
+"category": "supplies"
+},
+{
+"vendor": "บริษัท สิทธิกล จำกัด",
+"items": "อะไหล่เครื่องจักร",
+"category": "supplies"
+},
+{
+"vendor": "บริษัท บ้านสีสวย จำกัด",
+"items": "สี/กระดาษทราย/ทินเนอร์",
+"category": "cogs"
+},
+{
+"vendor": "บริษัท ซิกแนล อินเตอร์เทรด จำกัด",
+"items": "แอร์บับเบิ้ล/เทป",
+"category": "cogs"
+},
+{
+"vendor": "บริษัท ช.พานิช (ไทย) จำกัด",
+"items": "ท่อ/บอลวาลว์/วัสดุประปา",
+"category": "construction"
+},
+{
+"vendor": "ห้างหุ้นส่วนจำกัด ช.กิจเจริญโลหะภัณฑ์",
+"items": "BOLT/น็อต",
+"category": "cogs"
+},
+{
+"vendor": "ส.เลิศวัฒนนนท์",
+"items": "วัสดุก่อสร้างทั่วไป",
+"category": "construction"
+},
+{
+"vendor": "ห้างหุ้นส่วนจำกัด ธนภูมิ แทรคเตอร์",
+"items": "อะไหล่เครื่องจักร",
+"category": "supplies"
+},
+{
+"vendor": "บริษัท บุญถาวร รีเทล คอร์ปอเรชั่น จำกัด",
+"items": "กระเบื้อง/อุปกรณ์ประปา",
+"category": "construction"
+},
+{
+"vendor": "บริษัท ศรินทิพย์ อินเตอร์แพค จำกัด",
+"items": "ถุง",
+"category": "cogs"
+},
+{
+"vendor": "บริษัท เค.ซี.พี. ลูบริคแคนท์ จำกัด",
+"items": "น้ำมันเครื่องจักร",
+"category": "supplies"
+},
+{
+"vendor": "บริษัท หนองใหญ่ อินดัสทรี จำกัด",
+"items": "แผ่นเหล็ก",
+"category": "cogs"
+},
+{
+"vendor": "บริษัท แอลกลาส จำกัด",
+"items": "กระจก/อลูมิเนียม",
+"category": "construction"
+},
+{
+"vendor": "บริษัท คอนกรีต กรุ๊พ จำกัด",
+"items": "เสาเข็ม",
+"category": "construction"
+},
+{
+"vendor": "หจก.รุ่งเรืองค้าวัสดุก่อสร้าง2015",
+"items": "อุปกรณ์ฮาร์ดแวร์",
+"category": "construction"
+},
+{
+"vendor": "โอเค.อิเล็คทริค",
+"items": "อุปกรณ์ไฟฟ้า",
+"category": "construction"
+},
+{
+"vendor": "บางใหญ่ฟิตติ้ง",
+"items": "อะไหล่เครื่องจักร",
+"category": "supplies"
+},
+{
+"vendor": "บริษัท ไทยพาร์เซิล จำกัด (มหาชน)",
+"items": "COD/ค่าขนส่งสินค้า",
+"category": "selling"
+},
+{
+"vendor": "บริษัท เบญจรงค์ สตีล จำกัด",
+"items": "ค่าจ้างตัด",
+"category": "cogs"
+},
+{
+"vendor": "บริษัท ช้อปปี้ เอ็กซ์เพรส (ประเทศไทย) จำกัด",
+"items": "Commission fee/transaction fee/AMS/Administrative Fee",
+"category": "marketing"
+},
+{
+"vendor": "บริษัท ช้อปปี้ (ประเทศไทย) จำกัด",
+"items": "Commission fee/transaction fee/AMS/Administrative Fee",
+"category": "marketing"
+},
+{
+"vendor": "Tiktok Shop (Thailand) Ltd.",
+"items": "Platform Service Fee",
+"category": "marketing"
+},
+{
+"vendor": "Lazada Limited",
+"items": "Affiliate Ads/Payment Fee/Premium Package/LazCoins/Commission",
+"category": "marketing"
+},
+{
+"vendor": "Meta Platforms Ireland Limited",
+"items": "โฆษณา",
+"category": "marketing"
+},
+{
+"vendor": "Google Asia Pacific Pte. Ltd.",
+"items": "โฆษณา",
+"category": "marketing"
+},
+{
+"vendor": "ธนาคารออมสิน",
+"items": "ใบรับชำระเงินกู้ (เงินต้น)",
+"category": "debit_reduce"
+},
+{
+"vendor": "ธนาคารออมสิน",
+"items": "ใบรับชำระเงินกู้ (ดอกเบี้ย)",
+"category": "interest"
+},
+{
+"vendor": "ธนาคารพัฒนาวิสาหกิจขนาดกลางและขนาดย่อมแห่งประเทศไทย",
+"items": "ใบรับชำระเงินกู้ (ดอกเบี้ย)",
+"category": "interest"
+},
+{
+"vendor": "ธนาคารพัฒนาวิสาหกิจขนาดกลางและขนาดย่อมแห่งประเทศไทย",
+"items": "ใบรับชำระเงินกู้ (เงินต้น)",
+"category": "debit_reduce"
+},
+{
+"vendor": "บริษัท ธนาคารยูโอบี จำกัด (มหาชน)",
+"items": "ใบรับชำระเงินกู้ (ดอกเบี้ย)",
+"category": "interest"
+},
+{
+"vendor": "บริษัท ธนาคารยูโอบี จำกัด (มหาชน)",
+"items": "ใบรับชำระเงินกู้ (เงินต้น)",
+"category": "debit_reduce"
+},
+{
+"vendor": "บริษัท ฮอนด้า ลีสซิ่ง (ประเทศไทย) จำกัด",
+"items": "เช่าซื้อ (เงินต้น)",
+"category": "debit_reduce"
+},
+{
+"vendor": "บริษัท กรุงเทพแกรนด์แปซิฟิคลีส จำกัด",
+"items": "เช่าซื้อ (เงินต้น)",
+"category": "debit_reduce"
+},
+{
+"vendor": "ธนาคารทิสโก้ จำกัด (มหาชน)",
+"items": "เช่าซื้อ (เงินต้น)",
+"category": "debit_reduce"
+},
+{
+"vendor": "บริษัท ธนาคารทหารไทยธนชาต จำกัด (มหาชน)",
+"items": "เช่าซื้อ (เงินต้น)",
+"category": "debit_reduce"
+},
+{
+"vendor": "บริษัท ซัสโก้ บียอนด์ บีเคเค จำกัด",
+"items": "เช่าซื้อ (เงินต้น)",
+"category": "debit_reduce"
+},
+{
+"vendor": "บริษัท ไทยโอริกซ์ลีสซิ่ง จำกัด",
+"items": "เช่าซื้อ (เงินต้น)",
+"category": "debit_reduce"
+},
+{
+"vendor": "การไฟฟ้านครหลวง",
+"items": "ไฟฟ้า",
+"category": "cogs"
+},
+{
+"vendor": "การประปานครหลวง",
+"items": "ค่าน้ำและค่าบริการ",
+"category": "cogs"
+},
+{
+"vendor": "บริษัท พรีโม สเตชั่น จำกัด",
+"items": "ค่าน้ำมันเชื้อเพลิง",
+"category": "cogs"
+},
+{
+"vendor": "ธนาคาร ไทยพาณิชย์",
+"items": "",
+"category": "other"
+},
+{
+"vendor": "ธนาคาร ไทยพาณิชย์",
+"items": "",
+"category": "other"
+},
+{
+"vendor": "ธนาคารกสิกรไทย",
+"items": "",
+"category": "other"
+},
+{
+"vendor": "ธนาคารกสิกรไทย",
+"items": "",
+"category": "other"
+},
+{
+"vendor": "บริษัท โฮม โปรดักส์ เซ็นเตอร์ จำกัด (มหาชน)",
+"items": "ค่าบริการ",
+"category": "marketing"
+},
+{
+"vendor": "บริษัท โฮม โปรดักส์ เซ็นเตอร์ จำกัด (มหาชน)",
+"items": "ฮาร์ดแวร์/อุปกรณ์อื่นๆ",
+"category": "construction"
+},
+{
+"vendor": "บริษัท ซีอาร์ซี ไทวัสดุ จำกัด",
+"items": "ฮาร์ดแวร์/อุปกรณ์อื่นๆ",
+"category": "construction"
+},
+{
+"vendor": "บริษัท ซีอาร์ซี ไทวัสดุ จำกัด",
+"items": "ค่าบริการ",
+"category": "marketing"
+},
+{
+"vendor": "บริษัท วี.เอช.ซี.สตีลลิ่ง จำกัด",
+"items": "",
+"category": "construction"
+},
+{
+"vendor": "บริษัท สระบุรี แกรนิต จำกัด",
+"items": "หิน",
+"category": "construction"
+},
+{
+"vendor": "บริษัทเกี่ยวกับน้ำมัน",
+"items": "ค่าน้ำมันเชื้อเพลิง",
+"category": "fuel"
+},
+{
+"vendor": "บริษัท อิคาโน่ (ประเทศไทย) จำกัด",
+"items": "อุปกรณ์เฟอร์นิเจอร์",
+"category": "office_equip"
+},
+{
+"vendor": "บริษัท ออฟฟิศเมท จำกัด",
+"items": "อุปกรณ์เครื่องเขียน",
+"category": "office_equip"
+},
+{
+"vendor": "T AND B",
+"items": "ฮาร์ดแวร์/อุปกรณ์อื่นๆ",
+"category": "supplies"
+}
+]

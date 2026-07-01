@@ -1,0 +1,144 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL") // pooled connection (Supabase pooler :6543, pgbouncer)
+  directUrl = env("DIRECT_URL")   // direct connection (:5432) — used by prisma db push / migrate
+}
+
+model User {
+  id        String       @id @default(cuid())
+  email     String       @unique
+  name      String?
+  password  String
+  locale    String       @default("th")
+  role      String       @default("user") // user | admin
+  workspaceId String?    // shared-data owner: null = own data; set = see that user's shared workspace
+  createdAt DateTime     @default(now())
+  expenses   Expense[]
+  rules      VendorRule[]
+  categories Category[]
+  stockItems StockItem[]
+  settings   Settings?
+  syncStates SyncState[]
+}
+
+// Per-account chart of accounts; seeded from the K-Garden defaults, editable in Settings.
+model Category {
+  id      String  @id @default(cuid())
+  userId  String
+  user    User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  key     String                       // stable identifier used by expenses/rules
+  th      String
+  en      String
+  emoji   String  @default("📌")
+  group   String  @default("opex")      // cogs | opex | asset | finance
+  sort    Int     @default(0)
+  enabled Boolean @default(true)
+  builtin Boolean @default(false)
+
+  @@unique([userId, key])
+}
+
+// Accounting + company settings, one row per account.
+model Settings {
+  id               String  @id @default(cuid())
+  userId           String  @unique
+  user             User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  companyName      String?
+  taxId            String?
+  vatRate          Float   @default(7)
+  whtRate          Float   @default(3)
+  fiscalStartMonth Int     @default(1)  // 1-12
+  updatedAt        DateTime @updatedAt
+}
+
+// Stock items — "fill only the direct cost" (COGS). No selling price.
+model StockItem {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  name         String
+  sku          String?
+  unit         String   @default("ชิ้น")
+  quantity     Float    @default(0)
+  unitCost     Float    @default(0)        // direct cost per unit (COGS)
+  note         String?
+  purchaseDate DateTime @default(now())     // วันที่ซื้อ
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([userId, purchaseDate])
+}
+
+// "ตั้ง rule ว่าแต่ละเจ้าลงบัญชีแบบไหน" — vendor → category posting rule
+model VendorRule {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  pattern   String                    // vendor name or keyword to match
+  matchType String   @default("exact") // exact | contains
+  category  String                    // category key it posts to
+  note      String?                   // e.g. typical items bought
+  priority  Int      @default(0)       // higher wins on tie
+  enabled   Boolean  @default(true)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([userId])
+}
+
+model Expense {
+  id          String   @id @default(cuid())
+  userId      String
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  date        DateTime
+  vendor      String
+  category    String   @default("other")
+  amount      Float                       // total incl. VAT
+  vatAmount   Float    @default(0)        // VAT portion
+  taxType     String   @default("none")   // none | vat7 | wht3
+  note        String?
+  currency    String   @default("THB")
+  receiptUrl  String?                     // path under /uploads
+  source      String   @default("manual") // manual | scan | sync | sync-ai
+  externalId  String?                     // stable id from the source API (for incremental sync dedupe)
+  autoFilled  Boolean  @default(false)    // category was set by AI during sync (flag for review)
+
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@unique([userId, externalId])
+  @@index([userId, date])
+  @@index([userId, category])
+  @@index([userId, vendor])
+}
+
+// One row per user+source: remembers how far the incremental sync got, so we
+// never re-collect old data and can show "last synced at".
+model SyncState {
+  id           String    @id @default(cuid())
+  userId       String
+  user         User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  source       String    @default("sample") // which adapter (sample | flowaccount | bank | ...)
+  lastSyncedAt DateTime?                     // max transaction date pulled so far (the watermark)
+  lastRunAt    DateTime?                     // wall-clock of the last sync run
+  lastCount    Int       @default(0)         // rows imported on the last run
+  cursor       String?                       // opaque cursor for APIs that page
+  autoIntervalDays Int    @default(0)         // 0 = manual only; 7 | 15 | 30 = auto-collect cadence
+
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  @@unique([userId, source])
+}
